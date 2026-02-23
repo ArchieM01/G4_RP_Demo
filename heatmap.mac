@@ -1,0 +1,15 @@
+/run/initialize
+
+/score/create/boxMesh roomMesh
+
+# Half-widths: 400cm (X) x 1cm (Y) x 400cm (Z)
+/score/mesh/boxSize 400 1 400 cm
+/score/mesh/translate/xyz 0 0 0 cm
+
+/score/mesh/nBin 800 1 800
+/score/quantity/doseDeposit ambientDose
+/score/close
+
+/run/beamOn 5000000
+
+/score/dumpQuantityToFile roomMesh ambientDose LS3_Heatmap.txt

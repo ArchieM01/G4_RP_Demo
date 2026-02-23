@@ -1,0 +1,16 @@
+/vis/open OGL
+/vis/drawVolume
+/vis/viewer/set/viewpointThetaPhi 90 180
+/vis/scene/add/trajectories smooth
+/vis/scene/endOfEventAction accumulate
+
+
+/vis/filtering/trajectories/create/encounteredVolumeFilter survivorFilter
+/vis/filtering/trajectories/survivorFilter/add Phantom
+
+/vis/modeling/trajectories/create/drawByParticleID
+/vis/modeling/trajectories/drawByParticleID-0/set gamma green
+/vis/modeling/trajectories/drawByParticleID-0/set e- red
+
+
+

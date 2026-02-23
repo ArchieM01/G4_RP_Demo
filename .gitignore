@@ -1,0 +1,10 @@
+build/
+
+# data files that might end up in the main directory
+*.root
+*.txt
+*.csv
+
+# never ignore output pngs that may accidentally end up in build/
+!Heatmap.png
+!DoseDist.png
