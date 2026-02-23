@@ -1,7 +1,7 @@
 # Basic LHC Collimator Residual Dose Simulation
 
 ![LHC Collimator Dose Heatmap](Heatmap.png)
-> Heatmap displaying residual dose in mSv for a 1 hour exposure time
+> Heatmap displaying residual dose in mSv for a 1 hour exposure time. Region in dashed red circle is the water phantom.
 
 ## Overview
 Basic Geant4 simulation to model the residual radiation field of an activated LHC tertiary collimator (TCT) during hypothetical maintenance work.
